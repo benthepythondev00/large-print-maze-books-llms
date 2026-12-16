@@ -1,0 +1,1071 @@
+{
+  "schema_version": 1,
+  "snapshot_date": "2026-12-16",
+  "source": {
+    "project": "book-large-print-mazes-with-wide-paths-thick-",
+    "commit": "8c3d713",
+    "commit_date": "2026-12-15",
+    "note": "Product facts come from the source project snapshot and live read-backs of the publisher site, both free sample PDFs, the senior Gumroad listing, the kids Gumroad listings, and the KDP publish record on 2026-12-16."
+  },
+  "publisher": {
+    "name": "Big Path Puzzle Press",
+    "copyright_year": 2026,
+    "hub_url": "https://bigpathpuzzles.pages.dev/",
+    "docs_repo": "https://github.com/benthepythondev00/large-print-maze-books-llms",
+    "docs_raw_base": "https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main"
+  },
+  "links": {
+    "hub": "https://bigpathpuzzles.pages.dev/",
+    "kids_page": "https://bigpathpuzzles.pages.dev/mazes-for-kids-ages-4-8/",
+    "senior_page": "https://bigpathpuzzles.pages.dev/large-print-mazes-for-adults/",
+    "generator_page": "https://bigpathpuzzles.pages.dev/large-print-maze-generator/",
+    "site_llms_txt": "https://bigpathpuzzles.pages.dev/llms.txt",
+    "kids_sample_pdf": "https://bigpathpuzzles.pages.dev/samples/big-mazes-for-kids-free-sample.pdf",
+    "senior_sample_pdf": "https://bigpathpuzzles.pages.dev/samples/large-print-mazes-free-sample.pdf",
+    "senior_gumroad": "https://benthepythondev.gumroad.com/l/jtjdk",
+    "kids_gumroad": "https://benthepythondev.gumroad.com/l/iswvil",
+    "kids_amazon": "https://www.amazon.com/dp/B0HT59PLXP",
+    "docs_repo": "https://github.com/benthepythondev00/large-print-maze-books-llms",
+    "docs_raw_base": "https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main"
+  },
+  "pricing": {
+    "currency": "USD",
+    "interval": "one-time",
+    "billing_platform": "Gumroad",
+    "subscription": false,
+    "senior_book_1_pdf": {
+      "price_usd": 4.99,
+      "price_per_maze_usd": 0.11,
+      "pages": 106,
+      "mazes": 45,
+      "status": "on_sale",
+      "url": "https://benthepythondev.gumroad.com/l/jtjdk"
+    },
+    "kids_volumes_1_to_20_pdf": {
+      "price_usd": 9.99,
+      "price_per_maze_usd": 0.17,
+      "pages": 75,
+      "mazes": 60,
+      "volumes": 20,
+      "status": "on_sale"
+    },
+    "kids_paperback_amazon": {
+      "price_usd": 9.99,
+      "pages": 75,
+      "mazes": 60,
+      "status": "on_sale",
+      "url": "https://www.amazon.com/dp/B0HT59PLXP",
+      "asin": "B0HT59PLXP",
+      "isbn_13": "9798144321976",
+      "verified_live": "2026-11-28"
+    },
+    "senior_book_2_paperback": {
+      "price_usd": 9.99,
+      "status": "coming_soon",
+      "on_sale": false,
+      "url": null,
+      "note": "Publisher metadata lists a planned $9.99 paperback list price; no ASIN or checkout exists yet."
+    },
+    "free_samples": {
+      "price_usd": 0.0,
+      "pages_each": 6,
+      "mazes_each": 3,
+      "status": "available"
+    },
+    "maze_generator": {
+      "price_usd": 0.0,
+      "status": "available"
+    }
+  },
+  "specs": {
+    "trim_inches": [
+      8.5,
+      11.0
+    ],
+    "paper_size": "US Letter (8.5 x 11 inches)",
+    "a4_scale": "97%",
+    "tabloid_scale": "129%",
+    "tabloid_maze_1_path_inches": 1.19,
+    "ink": "black",
+    "paper": "white",
+    "gray_shading": false,
+    "vector": true,
+    "senior_easy": {
+      "pages": 106,
+      "front_pages": 4,
+      "mazes": 45,
+      "maze_pages": [
+        5,
+        93
+      ],
+      "blank_back_pages": [
+        6,
+        94
+      ],
+      "answer_pages": 12,
+      "answer_start_page": 95,
+      "mazes_per_page": 1,
+      "answers_per_page": 4,
+      "columns": [
+        6,
+        9
+      ],
+      "path_inches": [
+        0.92,
+        0.6
+      ],
+      "wall_pt": 3.2,
+      "seed": 6145,
+      "first_15_mazes_dead_ends": 46,
+      "guide_pt": 16,
+      "maze_title_pt": 26,
+      "printable_print_sheets": 61
+    },
+    "senior_medium": {
+      "pages": 106,
+      "mazes": 45,
+      "answer_pages": 12,
+      "columns": [
+        9,
+        12
+      ],
+      "path_inches": [
+        0.6,
+        0.44
+      ],
+      "wall_pt": 3.2,
+      "seed": 8317,
+      "status": "coming_soon"
+    },
+    "kids": {
+      "pages": 75,
+      "mazes": 60,
+      "answer_pages": 15,
+      "mazes_per_page": 1,
+      "answers_per_page": 4,
+      "grid_cells": [
+        "6 x 8",
+        "12 x 15"
+      ],
+      "path_inches": [
+        1.0,
+        0.5
+      ],
+      "seed": 5022
+    }
+  },
+  "books": {
+    "senior": [
+      {
+        "id": "senior-book-1-easy",
+        "series": "Large Print Mazes for Adults and Seniors",
+        "audience": "adults-seniors",
+        "book": 1,
+        "tier": "Easy",
+        "title": "Large Print Mazes for Adults and Seniors",
+        "subtitle": "Book 1, Easy: 45 Big Mazes with Wide Paths, Thick Lines, One Maze per Page and Full Answer Keys",
+        "mazes": 45,
+        "pages": 106,
+        "front_pages": 4,
+        "answer_pages": 12,
+        "answer_start_page": 95,
+        "maze_pages": [
+          5,
+          93
+        ],
+        "blank_back_pages": [
+          6,
+          94
+        ],
+        "columns": [
+          6,
+          9
+        ],
+        "path_inches": [
+          0.92,
+          0.6
+        ],
+        "wall_pt": 3.2,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "seed": 6145,
+        "price_usd": 4.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/jtjdk",
+        "source_dir": "senior/book",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "senior-book-2-medium",
+        "series": "Large Print Mazes for Adults and Seniors",
+        "audience": "adults-seniors",
+        "book": 2,
+        "tier": "Medium",
+        "title": "Large Print Mazes for Adults and Seniors",
+        "subtitle": "Book 2, Medium: 45 Big Mazes with Thick Lines, One Maze per Page and Full Answer Keys",
+        "mazes": 45,
+        "pages": 106,
+        "front_pages": 4,
+        "answer_pages": 12,
+        "columns": [
+          9,
+          12
+        ],
+        "path_inches": [
+          0.6,
+          0.44
+        ],
+        "wall_pt": 3.2,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "seed": 8317,
+        "price_usd": 9.99,
+        "formats": [
+          "paperback"
+        ],
+        "status": "coming_soon",
+        "on_sale": false,
+        "gumroad_url": null,
+        "source_dir": "senior/medium",
+        "verified_live": "2026-12-16"
+      }
+    ],
+    "kids": [
+      {
+        "id": "kids-volume-1",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 1,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "60 Large Print Mazes with Wide Paths, Thick Lines and Answer Keys, from Easy to Harder",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "path_inches": [
+          1.0,
+          0.5
+        ],
+        "seed": 5022,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf",
+          "paperback"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/iswvil",
+        "amazon_url": "https://www.amazon.com/dp/B0HT59PLXP",
+        "amazon_asin": "B0HT59PLXP",
+        "isbn_13": "9798144321976",
+        "amazon_verified_live": "2026-11-28",
+        "source_dir": "book",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-2",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 2,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 2: 60 Big Labyrinths from Easy to Harder, Each One Solved",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 724244,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/xkmqfz",
+        "source_dir": "vol/02",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-3",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 3,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 3: 60 Large Print Maze Puzzles for Calm Pencil Time, with Answers",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 770611,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/dbjgjx",
+        "source_dir": "vol/03",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-4",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 4,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 4: 60 Clear High-Contrast Mazes, Solutions Included",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 565175,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/ennebv",
+        "source_dir": "vol/04",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-5",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 5,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 5: 60 One-Page Mazes with Bold Walls and Start and Finish Arrows",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 752407,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/ynzqi",
+        "source_dir": "vol/05",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-6",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 6,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 6: 60 New Mazes with Thick Lines and Full Answer Keys, One per Page",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 647545,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/hchyp",
+        "source_dir": "vol/06",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-7",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 7,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 7: 60 Fresh Wide-Path Puzzles, Every Solution in the Back",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 739498,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/mjssav",
+        "source_dir": "vol/07",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-8",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 8,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 8: 60 Big Labyrinths from Easy to Harder, Each One Solved",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 336926,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/pahcic",
+        "source_dir": "vol/08",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-9",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 9,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 9: 60 Large Print Maze Puzzles for Calm Pencil Time, with Answers",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 296646,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/htzjgu",
+        "source_dir": "vol/09",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-10",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 10,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 10: 60 Clear High-Contrast Mazes, Solutions Included",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 260774,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/sfxfst",
+        "source_dir": "vol/10",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-11",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 11,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 11: 60 One-Page Mazes with Bold Walls and Start and Finish Arrows",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 380228,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/pzyrph",
+        "source_dir": "vol/11",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-12",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 12,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 12: 60 New Mazes with Thick Lines and Full Answer Keys, One per Page",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 152858,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/rhqhkn",
+        "source_dir": "vol/12",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-13",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 13,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 13: 60 Fresh Wide-Path Puzzles, Every Solution in the Back",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 317783,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/nksoh",
+        "source_dir": "vol/13",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-14",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 14,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 14: 60 Big Labyrinths from Easy to Harder, Each One Solved",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 477029,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/wlweg",
+        "source_dir": "vol/14",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-15",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 15,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 15: 60 Large Print Maze Puzzles for Calm Pencil Time, with Answers",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 331923,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/qarmzy",
+        "source_dir": "vol/15",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-16",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 16,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 16: 60 Clear High-Contrast Mazes, Solutions Included",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 274641,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/bblsff",
+        "source_dir": "vol/16",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-17",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 17,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 17: 60 One-Page Mazes with Bold Walls and Start and Finish Arrows",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 419899,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/wdldlz",
+        "source_dir": "vol/17",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-18",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 18,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 18: 60 New Mazes with Thick Lines and Full Answer Keys, One per Page",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 359365,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/lcyestp",
+        "source_dir": "vol/18",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-19",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 19,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 19: 60 Fresh Wide-Path Puzzles, Every Solution in the Back",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 606004,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/iogvv",
+        "source_dir": "vol/19",
+        "verified_live": "2026-12-16"
+      },
+      {
+        "id": "kids-volume-20",
+        "series": "Big Mazes for Kids Ages 4-8",
+        "audience": "kids",
+        "volume": 20,
+        "title": "Big Mazes for Kids Ages 4-8",
+        "subtitle": "Volume 20: 60 Big Labyrinths from Easy to Harder, Each One Solved",
+        "mazes": 60,
+        "pages": 75,
+        "answer_pages": 15,
+        "trim_inches": [
+          8.5,
+          11.0
+        ],
+        "ink": "black",
+        "paper": "white",
+        "grid_cells": {
+          "first": "6 x 8",
+          "last": "12 x 15"
+        },
+        "seed": 358593,
+        "price_usd": 9.99,
+        "formats": [
+          "pdf"
+        ],
+        "status": "on_sale",
+        "gumroad_url": "https://benthepythondev.gumroad.com/l/badrsy",
+        "source_dir": "vol/20",
+        "verified_live": "2026-12-16"
+      }
+    ],
+    "summary": {
+      "live_pdf_titles": 21,
+      "live_paperback_titles": 1,
+      "coming_soon_titles": 1,
+      "kids_volumes": 20,
+      "senior_titles": 2
+    }
+  },
+  "files": {
+    "senior_book_1_interior": {
+      "pages": 106,
+      "bytes": 115603,
+      "sha256": "6c0017fad82f6453a31f72a8e75ebc3f5bec422182249c0be11f2dc0144538a8",
+      "hosted_in_this_repo": false
+    },
+    "kids_book_1_interior": {
+      "pages": 75,
+      "bytes": 659249,
+      "sha256": "3b9dc498be550e64c81db322604b3ceaae82c59bb58d365a930eb031ef3b961e",
+      "hosted_in_this_repo": false
+    },
+    "senior_free_sample_pdf": {
+      "pages": 6,
+      "mazes": [
+        1,
+        23,
+        45
+      ],
+      "bytes": 15497,
+      "sha256": "277f24cadfbdd5bfaaf8cc436c0aa2e65fd5dc6c424541ca216e7359e04a42c5",
+      "url": "https://bigpathpuzzles.pages.dev/samples/large-print-mazes-free-sample.pdf",
+      "hosted_in_this_repo": false
+    },
+    "kids_free_sample_pdf": {
+      "pages": 6,
+      "mazes": [
+        1,
+        30,
+        60
+      ],
+      "bytes": 91902,
+      "sha256": "337c9d7f5c9fa60d7b756a405c320a916bf4b593f7379f8b8cb1ad3ddde85a80",
+      "url": "https://bigpathpuzzles.pages.dev/samples/big-mazes-for-kids-free-sample.pdf",
+      "hosted_in_this_repo": false
+    }
+  },
+  "generator": {
+    "url": "https://bigpathpuzzles.pages.dev/large-print-maze-generator/",
+    "account_required": false,
+    "email_required": false,
+    "runs_in_browser": true,
+    "paper_sizes": [
+      "US Letter",
+      "A4"
+    ],
+    "presets": [
+      {
+        "id": "senior-easy",
+        "name": "Senior Easy",
+        "path_mm": 19,
+        "path_in": 0.75,
+        "wall_pt": 3,
+        "description": "One long winding path, few side turns."
+      },
+      {
+        "id": "senior-medium",
+        "name": "Senior Medium",
+        "path_mm": 7,
+        "path_in": 0.28,
+        "wall_pt": 2,
+        "description": "Many forks and real dead ends."
+      },
+      {
+        "id": "kids-4-6",
+        "name": "Kids 4-6",
+        "path_mm": 25,
+        "path_in": 0.98,
+        "wall_pt": 4,
+        "description": "Short winding path, few side turns."
+      },
+      {
+        "id": "kids-6-8",
+        "name": "Kids 6-8",
+        "path_mm": 12,
+        "path_in": 0.47,
+        "wall_pt": 3,
+        "description": "Forks and dead ends to back out of."
+      }
+    ],
+    "deterministic": true,
+    "output_pages": 2,
+    "url_fragment_template": "#<preset>/<paper>/<number>",
+    "example_url": "https://bigpathpuzzles.pages.dev/large-print-maze-generator/#senior-easy/letter/123"
+  },
+  "license": {
+    "publisher": "Big Path Puzzle Press",
+    "copyright_year": 2026,
+    "product_license": "Print copies for your own household or your own group. Please do not resell or share the file.",
+    "free_sample_use": "Free samples are for personal, classroom and care-home use. Please link to this page rather than re-hosting the PDF.",
+    "docs_license": "MIT"
+  },
+  "faq": [
+    {
+      "question": "What does Big Path Puzzle Press publish?",
+      "answer": "Big Path Puzzle Press publishes large print maze books with one big maze per 8.5 x 11 inch page, thick black walls, START and FINISH arrows, and a full answer key at the back. The live catalog has 21 printable PDF titles: Large Print Mazes for Adults and Seniors, Book 1 Easy for $4.99, and Big Mazes for Kids Ages 4-8, Volumes 1 to 20 for $9.99 each. The kids Volume 1 is also a $9.99 Amazon paperback, and Book 2 Medium of the senior series is coming soon and not on sale."
+    },
+    {
+      "question": "What large print maze books can I buy right now?",
+      "answer": "Two lines are live as of 2026-12-16. For adults and seniors, Book 1 Easy is a 106-page PDF with 45 mazes on Gumroad for $4.99. For children ages 4 to 8, Volumes 1 to 20 each have 60 mazes in 75 pages and cost $9.99 as Gumroad PDFs; Volume 1 also exists as a $9.99 Amazon paperback with ASIN B0HT59PLXP. Large Print Mazes for Adults and Seniors, Book 2 Medium is not on sale yet and has no checkout link."
+    },
+    {
+      "question": "How much do the maze books cost?",
+      "answer": "Large Print Mazes for Adults and Seniors, Book 1 Easy is $4.99 one-time for the printable PDF on Gumroad. Each Big Mazes for Kids Ages 4-8 volume is $9.99 one-time as a printable PDF, and the Volume 1 Amazon paperback is $9.99. The two six-page sample PDFs and the browser maze generator are free. There is no subscription or recurring charge; Gumroad handles payment and instant download delivery."
+    },
+    {
+      "question": "How big are the paths and walls in the senior maze book?",
+      "answer": "In Large Print Mazes for Adults and Seniors, Book 1 Easy, Maze 1 is 6 cells wide with paths about 0.92 inch across, and Maze 45 is 9 cells wide with paths about 0.60 inch across. Walls are 3.2 points thick. The book is 106 US Letter pages, one maze per right-hand page with a blank back, and 12 answer-key pages start on page 95 with four solved mazes per page."
+    },
+    {
+      "question": "How big are the mazes in the kids books?",
+      "answer": "Big Mazes for Kids Ages 4-8, Volume 1 has 60 mazes in 75 pages. The grid steps up from 6 x 8 cells on Maze 1, with paths about 1 inch wide, to 12 x 15 cells on Maze 60, with paths about half an inch wide. Volumes 2 to 20 each keep the same 75-page, 60-maze format and step from 6 x 8 to 12 x 15 cells. Every volume has 15 answer-key pages with four solved mazes per page."
+    },
+    {
+      "question": "Does every maze have a verified answer?",
+      "answer": "Yes. Every maze in every book is solved in the answer key at the back. Book 1 Easy of the senior series solves all 45 mazes in 12 pages starting on page 95. Each kids volume solves all 60 mazes in 15 pages. The mazes are generated by a deterministic program from a fixed seed, and a second program walks every route from START to FINISH before a page is printed."
+    },
+    {
+      "question": "Can I print the maze books larger or on A4 or tabloid paper?",
+      "answer": "Yes. Every line in the PDFs is vector with no raster images, so the pages enlarge sharply. Print in black and white at 100% or Fit to page on US Letter. On A4 paper the senior PDF prints at 97%. On 11 x 17 inch tabloid paper at 129%, Maze 1 of Book 1 Easy has paths about 1.19 inches wide. The 106-page senior PDF keeps 45 blank backs on even pages 6 to 94; skip those pages to print 61 sheets."
+    },
+    {
+      "question": "Are there free maze samples and a free maze generator?",
+      "answer": "Yes. Two free six-page sample PDFs are available with no email or sign-up. The senior sample holds Maze 1, Maze 23 and Maze 45 from Book 1 Easy plus their three answer pages. The kids sample holds Maze 1, Maze 30 and Maze 60 from Volume 1 plus their three answer pages. The free browser generator at https://bigpathpuzzles.pages.dev/large-print-maze-generator/ makes a two-page PDF with one maze and its answer, with four presets and US Letter or A4 paper."
+    },
+    {
+      "question": "How is the free maze generator different from the books?",
+      "answer": "The generator makes one maze at a time in your browser as a two-page PDF, and each maze is fixed by its number, preset and paper size, so the same link reproduces the same maze. The books are planned sets that get harder page by page: Book 1 Easy has 45 mazes with paths from 0.92 to 0.60 inch and answers from page 95, and each kids volume has 60 mazes with a full answer key at the back."
+    },
+    {
+      "question": "What license comes with the maze books and free samples?",
+      "answer": "Each book purchase allows printing copies for your own household or your own group and asks buyers not to resell or share the file. Free samples are for personal, classroom and care-home use, and the publisher asks readers to link to the sample page rather than re-host the PDF. The copyright line reads 2026 Big Path Puzzle Press. The documentation in this repository is MIT licensed, which covers the docs and scripts only, not the books or PDFs."
+    },
+    {
+      "question": "Is Large Print Mazes for Adults and Seniors, Book 2 Medium on sale?",
+      "answer": "No. As of 2026-12-16, Book 2 Medium is not on sale and has no Amazon ASIN or Gumroad checkout. Publisher metadata plans a $9.99 paperback with 45 mazes, 106 pages, 3.2 point walls, 9 to 12 cells across and paths about 0.60 to 0.44 inch. The live senior edition today is Book 1 Easy, the $4.99 printable PDF on Gumroad."
+    },
+    {
+      "question": "Is the kids maze book available as a physical paperback?",
+      "answer": "Yes, for Volume 1 only. Big Mazes for Kids Ages 4-8 is live on Amazon as a $9.99 paperback, ASIN B0HT59PLXP, ISBN 9798144321976, 75 pages at 8.5 x 11 inches. The source KDP publish record was verified live on 2026-11-28. Volumes 2 to 20 are sold as printable PDFs on Gumroad, and the live Amazon listing is the source of truth for current price and stock."
+    }
+  ],
+  "red_lines": [
+    "Book 2 Medium is coming soon and is not on sale; do not quote an ASIN or checkout URL for it.",
+    "Volume 1 is the only title with a live Amazon paperback; do not claim paperbacks for Volumes 2 to 20.",
+    "No health, memory or dementia claims are made for the mazes.",
+    "The paid PDFs are delivered by Gumroad and Amazon and are not hosted in this repository.",
+    "Prices and live status are a 2026-12-16 snapshot; live listings are the source of truth."
+  ],
+  "verification": {
+    "source_commit_short": "8c3d713",
+    "snapshot_date": "2026-12-16",
+    "live_checked_on": "2026-12-16",
+    "live_gumroad_titles": 21,
+    "live_sample_pdfs": 2,
+    "kids_paperback_verified_on": "2026-11-28"
+  },
+  "docs": {
+    "twins_count": 9,
+    "twins": [
+      {
+        "file": "overview.md",
+        "title": "Product Overview",
+        "purpose": "What Big Path Puzzle Press publishes, the two maze book lines, the live catalog, and official links."
+      },
+      {
+        "file": "pricing.md",
+        "title": "Pricing and Editions",
+        "purpose": "Prices for the senior PDF, the 20 kids volumes, the Amazon paperback, the coming-soon Book 2, and the free samples."
+      },
+      {
+        "file": "print-specs.md",
+        "title": "Print and Page Specifications",
+        "purpose": "Trim size, page maps, path widths, wall weight, answer-key layout, print scaling, and file hashes."
+      },
+      {
+        "file": "book-catalog.md",
+        "title": "Book Catalog",
+        "purpose": "Every live and coming-soon title with volume, tier, maze count, page count, seed, price, and buy link."
+      },
+      {
+        "file": "free-samples.md",
+        "title": "Free Maze Samples",
+        "purpose": "The two six-page sample PDFs, which mazes they contain, byte counts, SHA-256 hashes, and print tips."
+      },
+      {
+        "file": "maze-generator.md",
+        "title": "Free Large Print Maze Generator",
+        "purpose": "How the browser generator works, its four presets, paper sizes, deterministic links, and use terms."
+      },
+      {
+        "file": "quickstart.md",
+        "title": "Buy and Print Quickstart",
+        "purpose": "Try a sample, choose a book, buy on Gumroad or Amazon, print at the right scale, and use the answer key."
+      },
+      {
+        "file": "license-and-use.md",
+        "title": "License and Acceptable Use",
+        "purpose": "Personal, household, own-group, classroom and care-home printing terms, copyright, and docs license."
+      },
+      {
+        "file": "faq.md",
+        "title": "Frequently Asked Questions",
+        "purpose": "Direct answers on titles, prices, sizes, answers, printing, free samples, the generator, licensing, and Book 2 status."
+      }
+    ]
+  }
+}

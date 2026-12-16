@@ -1,0 +1,55 @@
+# Big Path Puzzle Press Large Print Maze Books
+
+> Big Path Puzzle Press publishes large print maze books with one maze per 8.5 x 11 inch page, thick black walls, START and FINISH arrows, and a full answer key at the back. The live catalog has 21 printable PDF titles: Large Print Mazes for Adults and Seniors, Book 1 Easy (45 mazes, 106 pages, $4.99), and Big Mazes for Kids Ages 4-8, Volumes 1 to 20 (60 mazes, 75 pages, $9.99 each). Volume 1 of the kids series is also a $9.99 Amazon paperback. Book 2 Medium of the senior series is coming soon and not on sale. Two free 6-page sample PDFs and a free browser maze generator are available.
+
+Publisher page: https://bigpathpuzzles.pages.dev/
+Senior Book 1 Easy checkout: https://benthepythondev.gumroad.com/l/jtjdk
+Kids Volume 1 checkout: https://benthepythondev.gumroad.com/l/iswvil
+Documentation repository: https://github.com/benthepythondev00/large-print-maze-books-llms
+Snapshot: 2026-12-16 (maze source commit 8c3d713)
+
+## Core docs
+
+- [Product Overview](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/overview.md): What the press publishes, both maze book lines, the live catalog, and official links.
+- [Pricing and Editions](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/pricing.md): $4.99 senior PDF, $9.99 kids PDFs and Amazon paperback, coming-soon Book 2, free samples, and billing.
+- [Print and Page Specifications](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/print-specs.md): Trim size, page maps, path widths, wall weight, answer-key layout, print scaling, and file hashes.
+- [Book Catalog](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/book-catalog.md): All 22 titles with book or volume, subtitle, maze count, page count, seed, price, and buy link.
+- [Free Maze Samples](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/free-samples.md): The two 6-page sample PDFs, their mazes, byte counts, SHA-256 hashes, and use terms.
+- [Free Large Print Maze Generator](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/maze-generator.md): The browser generator, its four presets, US Letter and A4 output, deterministic links, and terms.
+- [Buy and Print Quickstart](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/quickstart.md): Try a sample, choose a book, buy on Gumroad or Amazon, print at the right scale, and check answers.
+- [License and Acceptable Use](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/license-and-use.md): Household and own-group printing terms, sample terms, copyright, and MIT docs license.
+- [Frequently Asked Questions](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/faq.md): 12 direct answers on titles, prices, sizes, answers, printing, samples, licensing, and Book 2 status.
+
+## Machine-readable files
+
+- [Complete single-file reference](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/llms-full.txt): All 9 Markdown twins concatenated for one-fetch ingestion.
+- [Structured catalog](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/catalog.json): Publisher, links, pricing, specs, all 22 book rows, file hashes, generator presets, license, 12 FAQ entries, twins index, and red lines.
+- [README](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/README.md): Repository guide, quick links, attribution, and verification commands.
+- [Verification script](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/scripts/verify.py): Stdlib-only bundle validation and `llms-full.txt` writer.
+- [Tests](https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/tests/test_bundle.py): Offline unit tests for structure, links, counts, prices, and book rows.
+
+## Key facts
+
+- **Publisher:** Big Path Puzzle Press (copyright 2026).
+- **Live catalog:** 21 printable PDF titles on Gumroad, 1 Amazon paperback, and 1 title coming soon and not on sale.
+- **Senior Book 1 Easy:** 45 mazes, 106 pages, 45 right-hand maze pages with blank backs, 12 answer pages from page 95, 3.2 point walls, paths 0.92 to 0.60 inch, 6 to 9 cells across, seed 6145, $4.99 printable PDF at https://benthepythondev.gumroad.com/l/jtjdk.
+- **Senior Book 2 Medium:** 45 mazes, 106 pages, 3.2 point walls, paths 0.60 to 0.44 inch, 9 to 12 cells across, seed 8317, planned $9.99 paperback, coming soon and not on sale, no ASIN or checkout as of 2026-12-16.
+- **Kids Volume 1:** 60 mazes, 75 pages, 15 answer pages with four solutions per page, 6 x 8 to 12 x 15 cells, paths about 1 inch down to about 0.5 inch, seed 5022, $9.99 printable PDF at https://benthepythondev.gumroad.com/l/iswvil and $9.99 Amazon paperback ASIN B0HT59PLXP, ISBN 9798144321976.
+- **Kids Volumes 2 to 20:** each 60 mazes in 75 pages with its own subtitle and seed, stepping from 6 x 8 to 12 x 15 cells, $9.99 printable PDF each; links for all 19 volumes are in book-catalog.md.
+- **Trim and ink:** 8.5 x 11 inches (US Letter), black vector lines on white paper, no gray shading, no raster images; A4 prints at 97% and 11 x 17 inch tabloid at 129% (Maze 1 of Book 1 Easy reaches paths about 1.19 inches wide).
+- **Free senior sample PDF:** 6 pages with Maze 1, 23 and 45 plus answer pages at https://bigpathpuzzles.pages.dev/samples/large-print-mazes-free-sample.pdf (15,497 bytes, SHA-256 277f24cadfbdd5bfaaf8cc436c0aa2e65fd5dc6c424541ca216e7359e04a42c5).
+- **Free kids sample PDF:** 6 pages with Maze 1, 30 and 60 plus answer pages at https://bigpathpuzzles.pages.dev/samples/big-mazes-for-kids-free-sample.pdf (91,902 bytes, SHA-256 337c9d7f5c9fa60d7b756a405c320a916bf4b593f7379f8b8cb1ad3ddde85a80).
+- **Free maze generator:** in-browser two-page PDF with one maze and its answer, four presets (Senior Easy 19 mm paths and 3 pt walls, Senior Medium 7 mm and 2 pt, Kids 4-6 25 mm and 4 pt, Kids 6-8 12 mm and 3 pt), US Letter or A4, no account or email, deterministic by number, preset and paper at https://bigpathpuzzles.pages.dev/large-print-maze-generator/.
+- **License:** book purchases allow printing for your own household or own group and ask buyers not to resell or share the file. Free samples are for personal, classroom and care-home use; link rather than re-host. Docs are MIT, which does not cover the books or PDFs.
+- **Honest scope:** prices and status are a 2026-12-16 snapshot; the live Gumroad and Amazon listings are the source of truth. Book 2 Medium is not available, and only kids Volume 1 has a live paperback. No health claims are made.
+
+## Optional
+
+- [Publisher hub](https://bigpathpuzzles.pages.dev/): Free samples, print tips and links to both book lines.
+- [Senior sample page](https://bigpathpuzzles.pages.dev/large-print-mazes-for-adults/): Free large print mazes for adults and seniors.
+- [Kids sample page](https://bigpathpuzzles.pages.dev/mazes-for-kids-ages-4-8/): Free printable mazes for kids ages 4 to 8.
+- [Publisher llms.txt](https://bigpathpuzzles.pages.dev/llms.txt): Short agent index on the live publisher site.
+- [Kids Amazon paperback](https://www.amazon.com/dp/B0HT59PLXP): $9.99 paperback of Volume 1, ASIN B0HT59PLXP.
+
+---
+Snapshot: 2026-12-16 (maze source commit 8c3d713). Publisher page: https://bigpathpuzzles.pages.dev/. Agent index: https://raw.githubusercontent.com/benthepythondev00/large-print-maze-books-llms/main/llms.txt
